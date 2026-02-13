@@ -1,0 +1,17 @@
+
+<div class="scene-container">
+  <!-- Three.js Canvas Container -->
+  <div #canvasContainer class="canvas-container"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" [class.hidden]="!isLoading">
+    <div class="preloader-content">
+      <div class="spinner"></div>
+      <div class="loading-text">Loading Scene...</div>
+      <div class="progress-bar">
+        <div class="progress-fill" [style.width.%]="loadingProgress"></div>
+      </div>
+      <div class="percentage">{{ loadingProgress.toFixed(0) }}%</div>
+    </div>
+  </div>
+</div>
