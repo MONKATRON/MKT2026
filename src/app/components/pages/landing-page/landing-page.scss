@@ -1,8 +1,11 @@
 .scene-container {
-  position: relative;
+  position: fixed;
   width: 100vw;
   height: 100vh;
   overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: 100;
 }
 
 .canvas-container {
@@ -24,7 +27,7 @@
   left: 0;
   width: 100vw;
   height: 100vh;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #666 0%, #999 100%);
   display: flex;
   justify-content: center;
   align-items: center;
